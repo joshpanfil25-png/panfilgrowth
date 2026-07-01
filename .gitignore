@@ -1,0 +1,14 @@
+node_modules
+dist
+dist-ssr
+*.local
+.vercel
+.DS_Store
+npm-debug.log*
+
+# TypeScript build artifacts
+*.tsbuildinfo
+
+# Emitted from vite.config.ts by tsc -b
+vite.config.js
+vite.config.d.ts
